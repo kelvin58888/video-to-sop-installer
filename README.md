@@ -4,9 +4,9 @@
 
 ## 下載
 
-[下載 V1.10.1 安裝包（ZIP）](https://github.com/kelvin58888/video-to-sop-installer/releases/download/v1.10.1/video-to-sop-online-installer-v1.10.1.zip)
+[下載 V1.10.2 安裝包（ZIP）](https://github.com/kelvin58888/video-to-sop-installer/releases/download/v1.10.2/video-to-sop-online-installer-v1.10.2.zip)
 
-SHA-256：`43015539ffc127b5018999d5c69c7f046575d218d6c9dc5232fc0213430b0744`
+SHA-256：`ffa27947fd7b4978f596e57b852db6c6a76c373dfd3a5bc6d19c86cb62bba21f`
 
 ## 安裝
 
@@ -21,4 +21,4 @@ SHA-256：`43015539ffc127b5018999d5c69c7f046575d218d6c9dc5232fc0213430b0744`
 4. 依畫面選擇一種或兩種外語。繁體中文固定為主語言；外語可選越南文、印尼文或泰文。安裝器只補齊所選語言需要的字型。
 5. 安裝完成後重新啟動 Codex。安裝結果會寫入 `Documents/Codex/SOP_System/logs/`。
 
-如果 Windows 顯示亂碼或腳本剖析錯誤，請確認使用的是 **V1.10.1**，且安裝程式來自上方新解壓縮的資料夾。
+如果 Windows 顯示亂碼、腳本剖析錯誤或安裝報告錯誤，請確認使用的是 **V1.10.2**，且安裝程式來自上方新解壓縮的資料夾。
